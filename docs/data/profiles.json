@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "default_profile": "retrograde-142-732",
+  "default_profile": "retrograde-142",
   "supported_families": [
     "retrograde",
     "polar",
@@ -12,12 +12,17 @@
       "id": "retrograde-142",
       "label": "Retrograde 142° · 702 km",
       "family": "retrograde",
-      "default_mission": "yaogan50-03",
+      "default_mission": "yaogan50-05",
       "missions": [
         {
           "id": "yaogan50-03",
           "label": "Yaogan-50 03 · 23 Oct 2026",
           "file": "data/yaogan50-03.json"
+        },
+        {
+          "id": "yaogan50-05",
+          "label": "Yaogan-50 05 · 18 Dec 2026",
+          "file": "data/yaogan50-05.json"
         }
       ]
     },
@@ -36,6 +41,7 @@
     }
   ],
   "mission_order": [
+    "yaogan50-05",
     "yaogan50-04",
     "yaogan50-03"
   ]

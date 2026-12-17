@@ -12,7 +12,7 @@ const near=(a,b,tol=1e-7)=>assert.ok(Math.abs(a-b)<tol,`${a} vs ${b}`);
 test('manifest has explicit default independent of profile order',()=>{
   validateManifest(index);
   const more=structuredClone(index);more.profiles.push({...structuredClone(more.profiles[0]),id:'test-polar-fixture',label:'Test fixture'});
-  assert.equal(index.default_profile,'retrograde-142-732');   // the profile of the latest mission
+  assert.equal(index.default_profile,'retrograde-142');   // the profile of the latest mission
   assert.equal(selectProfile(more,new URLSearchParams()).profile.id,index.default_profile);
   assert.equal(selectProfile(more,new URLSearchParams('profile=test-polar-fixture')).profile.id,'test-polar-fixture');
   assert.equal(selectProfile(more,new URLSearchParams('profile=unknown')).profile.id,index.default_profile);
