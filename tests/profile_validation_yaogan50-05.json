@@ -20,7 +20,7 @@
       12993.098521
     ],
     "interpolation": "cubic Hermite in ECEF using transformed source velocities",
-    "source_frame_roundtrip_max_km": 7.156529775144815e-06
+    "source_frame_roundtrip_max_km": 7.156529740800867e-06
   },
   "tracks": {
     "ascent": {
@@ -35,7 +35,7 @@
       "met0": 825.0,
       "dt_s": 5.000588433178753,
       "end_met_s": 9951.073890551224,
-      "wgs84_roundtrip_max_km": 7.110611477401355e-06
+      "wgs84_roundtrip_max_km": 7.11061056790642e-06
     }
   },
   "orbit_duration_s": 9126.073890551224,
@@ -62,13 +62,13 @@
     "jplephem": "2.24"
   },
   "inputs_sha256": {
-    "metadata.json": "8772a47f09e31f4803300238a4b307eb0cc0d820e2ee01ebf31b6032385c78fe",
-    "Yaogan-50_05_trajectory.csv": "764c58c9815da8f7e8fab1eb2a6718be0ce1819f6d63f5ecce12fd71795fdec5",
-    "Yaogan-50_05_prelaunch.tle": "4e460f78a71efba2211e2dc496925441ea07f810069cf060f1adc498026a36b2",
+    "metadata.json": "9222d46a33c5c039298c2b7a2c702aeb65f43b90980c170a7c806e410ae54cb6",
+    "Yaogan-50_05_trajectory.csv": "396ed6347ac50faf583e59c6e25fd9c86e25e5e4fc9564b572025f3bf0e16a96",
+    "Yaogan-50_05_prelaunch.tle": "0441230ab42714bf5545fee42bf675bd65adf33fbd9bb32ea48c12c6097fc3e3",
     "Launch_NOTAM_20261218_CZ-6A.kml": "288f9f139d82fee0ad881e5180221e9f189f8e4a8b62efd90daef3a5941c7ba2"
   },
   "outputs_sha256": {
-    "yaogan50-05.json": "aa559174200310f838dbbce24a4d506b88fcfd77bd3b2675fc93f107d1311d3a",
+    "yaogan50-05.json": "2458fe9927c2c59804853f2d5eca18300563a75c76f59d9a0f7009394d480a3c",
     "profiles.json": "6af9ce7716b424922ff7aa78dea61008b5cb56d871769f9ec24c8f6fdcf01f30"
   }
 }
